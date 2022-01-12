@@ -4,7 +4,6 @@
 ---
 ### fill
 ```
-
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
@@ -62,9 +61,10 @@ M;JNE
 
 @0
 0;JMP
+```
 ---
 ### mult
-```
+``` 
 // This file is part of www.nand2tetris.org
 // and the book "The Elements of Computing Systems"
 // by Nisan and Schocken, MIT Press.
