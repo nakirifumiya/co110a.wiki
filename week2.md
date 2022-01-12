@@ -167,6 +167,7 @@ CHIP DMux4Way {
     DMux(in=Duxb,sel=sel[0],a=c,b=d);
 }
 ```
+---
 ### DMux8Way
 ```
 CHIP DMux8Way {
