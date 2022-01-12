@@ -27,6 +27,7 @@ CHIP Not16 {
     Not(in=in[15],out=out[15]);
 }
 ```
+![Not16](https://user-images.githubusercontent.com/80063674/149099555-4c8d4d9e-dd24-42fc-91b8-476cc46ad957.png)
 ---
 ### And16
 ```
@@ -53,6 +54,7 @@ CHIP And16 {
     And(a=a[15],b=b[15],out=out[15]);
 }
 ```
+![And16](https://user-images.githubusercontent.com/80063674/149099517-957433b2-219f-4e77-81d8-2cb508515db2.png)
 ---
 ### Or16
 ```
@@ -79,6 +81,7 @@ CHIP Or16 {
     Or(a=a[15],b=b[15],out=out[15]);
 }
 ```
+![Or16](https://user-images.githubusercontent.com/80063674/149100175-8fdfb99e-5760-4d79-9f1f-b3d712ee72a9.png)
 ---
 ### Mux16
 ```
@@ -105,6 +108,7 @@ CHIP Mux16 {
     Mux(a = a[15], b = b[15], sel = sel, out = out[15]);
 }
 ```
+![Mux16](https://user-images.githubusercontent.com/80063674/149099547-ad485ede-93f6-4bf1-90f6-7dee874a504d.png)
 ---
 ### Or8Way
 ```
@@ -123,6 +127,7 @@ CHIP Or8Way {
     Or(a = Or0123, b = Or4567, out = out);
 }
 ```
+![Or8Way](https://user-images.githubusercontent.com/80063674/149099562-913ba632-7ea4-45e0-a568-9f6499504665.png)
 ---
 ### Mux4Way16
 ```
@@ -137,6 +142,7 @@ CHIP Mux4Way16 {
     Mux16(a = Muxab, b = Muxcd, sel = sel[1], out = out);
 }
 ```
+![Mux4Way16](https://user-images.githubusercontent.com/80063674/149099536-4c25dde9-63e7-46cb-9d77-00007e3048e4.png)
 ---
 ### Mux8Way16
 ```
@@ -153,6 +159,7 @@ CHIP Mux8Way16 {
     Mux16(a=Mux4abcd,b=Mux4efgh,sel=sel[2],out=out);
 }
 ```
+![Mux8Way16](https://user-images.githubusercontent.com/80063674/149099543-8f3d0f50-d6c1-4ed1-9dc3-aee2659d9b10.png)
 ---
 ### DMux4Way
 ```
@@ -167,6 +174,7 @@ CHIP DMux4Way {
     DMux(in=Duxb,sel=sel[0],a=c,b=d);
 }
 ```
+![DMux4Way](https://user-images.githubusercontent.com/80063674/149099519-6a2b8882-22ce-4b7b-95a2-8a495a78c609.png)
 ---
 ### DMux8Way
 ```
@@ -181,4 +189,5 @@ CHIP DMux8Way {
     DMux4Way(in=bDMux,sel=sel[0..1],a=e,b=f,c=g,d=h);
 }
 ```
+![DMux8Way](https://user-images.githubusercontent.com/80063674/149099525-b7eb11a8-d8d8-48c0-96f4-9d712c96b799.png)
 ---
