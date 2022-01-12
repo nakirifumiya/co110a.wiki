@@ -57,8 +57,8 @@ CHIP And16 {
 ### Or16
 ```
 CHIP Or16 {
-    IN a[0], b[0];
-    OUT out[0];
+    IN a[16], b[16];
+    OUT out[16];
 
     PARTS:
     Or(a=a[0],b=b[0],out=out[0]);
