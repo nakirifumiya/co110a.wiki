@@ -4,15 +4,6 @@
 ---
 ### HalfAdder
 ```
-// This file is part of www.nand2tetris.org
-// and the book "The Elements of Computing Systems"
-// by Nisan and Schocken, MIT Press.
-// File name: projects/02/HalfAdder.hdl
-
-/**
- * Computes the sum of two bits.
- */
-
 CHIP HalfAdder {
     IN a, b;    // 1-bit inputs
     OUT sum,    // Right bit of a + b 
@@ -26,15 +17,6 @@ CHIP HalfAdder {
 ---
 ### FullAdder
 ```
-// This file is part of www.nand2tetris.org
-// and the book "The Elements of Computing Systems"
-// by Nisan and Schocken, MIT Press.
-// File name: projects/02/FullAdder.hdl
-
-/**
- * Computes the sum of three bits.
- */
-
 CHIP FullAdder {
     IN a, b, c;  // 1-bit inputs
     OUT sum,     // Right bit of a + b + c
@@ -53,16 +35,6 @@ CHIP FullAdder {
 ---
 ### Adder16
 ```
-// This file is part of www.nand2tetris.org
-// and the book "The Elements of Computing Systems"
-// by Nisan and Schocken, MIT Press.
-// File name: projects/02/Adder16.hdl
-
-/**
- * Adds two 16-bit values.
- * The most significant carry bit is ignored.
- */
-
 CHIP Add16 {
     IN a[16], b[16];
     OUT out[16];
@@ -89,16 +61,6 @@ CHIP Add16 {
 ---
 ### Inc16
 ```
-// This file is part of www.nand2tetris.org
-// and the book "The Elements of Computing Systems"
-// by Nisan and Schocken, MIT Press.
-// File name: projects/02/Inc16.hdl
-
-/**
- * 16-bit incrementer:
- * out = in + 1 (arithmetic addition)
- */
-
 CHIP Inc16 {
     IN in[16];
     OUT out[16];
