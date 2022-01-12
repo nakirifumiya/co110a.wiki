@@ -17,8 +17,8 @@
 -----|--------|
 week1|[https://github.com/nakirifumiya/co110a/wiki/week1](https://github.com/nakirifumiya/co110a/wiki/week1)
 week2|[https://github.com/nakirifumiya/co110a/wiki/week2](https://github.com/nakirifumiya/co110a/wiki/week2)
-week3|
-week4|
+week3|[https://github.com/nakirifumiya/co110a/wiki/week3](https://github.com/nakirifumiya/co110a/wiki/week3)
+week4|[https://github.com/nakirifumiya/co110a/wiki/week4](https://github.com/nakirifumiya/co110a/wiki/week4)
 week5|
 
 ---
