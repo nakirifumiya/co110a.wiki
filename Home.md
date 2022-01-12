@@ -19,15 +19,17 @@ week1|[https://github.com/nakirifumiya/co110a/wiki/week1](https://github.com/nak
 week2|[https://github.com/nakirifumiya/co110a/wiki/week2](https://github.com/nakirifumiya/co110a/wiki/week2)
 week3|[https://github.com/nakirifumiya/co110a/wiki/week3](https://github.com/nakirifumiya/co110a/wiki/week3)
 week4|[https://github.com/nakirifumiya/co110a/wiki/week4](https://github.com/nakirifumiya/co110a/wiki/week4)
-week5|
+week5|[https://github.com/nakirifumiya/co110a/wiki/week5](https://github.com/nakirifumiya/co110a/wiki/week5)
+week6|[https://github.com/nakirifumiya/co110a/wiki/week6](https://github.com/nakirifumiya/co110a/wiki/week6)
+week7|[https://github.com/nakirifumiya/co110a/wiki/week7](https://github.com/nakirifumiya/co110a/wiki/week7)
+week8|[https://github.com/nakirifumiya/co110a/wiki/week8](https://github.com/nakirifumiya/co110a/wiki/week8)
+week9|[https://github.com/nakirifumiya/co110a/wiki/week9](https://github.com/nakirifumiya/co110a/wiki/week9)
 
 ---
 
 欄位 | 作業連結
 -----|--------
-homework1|
-homework2|
-homework3|
+homework1|[https://github.com/nakirifumiya/co110a/blob/master/271710694_1044474146128301_7128151131177955580_n.jpg](https://github.com/nakirifumiya/co110a/blob/master/271710694_1044474146128301_7128151131177955580_n.jpg)
 ---
 
 <a href="#" class="back-to-top">︽to the top︽</a>
