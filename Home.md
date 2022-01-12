@@ -15,8 +15,8 @@
 
 欄位 | 筆記連結
 -----|--------|
-week1|
-week2|
+week1|[https://github.com/nakirifumiya/co110a/wiki/week1](https://github.com/nakirifumiya/co110a/wiki/week1)
+week2|[https://github.com/nakirifumiya/co110a/wiki/week2](https://github.com/nakirifumiya/co110a/wiki/week2)
 week3|
 week4|
 week5|
