@@ -55,7 +55,7 @@ CHIP Xor {
     And(a=oab, b=nab, out=out);
 }
 ```
-![XOR](https://user-images.githubusercontent.com/80063674/149087124-badea6f2-78b5-40cf-b9f5-74637b5c6888.png)
+![XOR](https://user-images.githubusercontent.com/80063674/149126040-0bb92bfc-020b-4837-8066-a32fa2e4be66.png)
 ---
 ### Mux
 ```
