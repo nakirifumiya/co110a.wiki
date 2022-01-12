@@ -37,4 +37,5 @@ CHIP ALU {
     Not(in=Nzr, out=zr)
 }
 ```
+![ALU](https://user-images.githubusercontent.com/80063674/149091750-0cb35762-c514-4640-bfc0-4b27705d7fef.png)
 ---
