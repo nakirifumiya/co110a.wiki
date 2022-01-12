@@ -14,6 +14,7 @@ CHIP Bit {
     DFF(in = temp, out = self, out = out );
 }
 ```
+![bit](https://user-images.githubusercontent.com/80063674/149127365-644b0d50-569c-497c-9df3-daa6ae4867cf.png)
 ---
 ### Register
 ```
